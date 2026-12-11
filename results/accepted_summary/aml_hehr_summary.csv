@@ -1,0 +1,5 @@
+model,metric,mean,sd,samples,converged_folds
+official_barcodes,accuracy,0.7900900900900901,0.041815536342610295,181,5
+official_barcodes,weighted_f1,0.787409907883592,0.044251051259820914,181,5
+official_barcodes,macro_f1,0.7525551956815115,0.06336212212182635,181,5
+official_barcodes,balanced_accuracy,0.7478571428571428,0.07066757315552595,181,5

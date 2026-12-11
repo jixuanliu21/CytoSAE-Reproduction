@@ -1,0 +1,18 @@
+{
+  "cff-version": "1.2.0",
+  "message": "If using these reproduction materials, cite this project and the original study identified in the asset manifest.",
+  "title": "CytoSAE-Reproduction",
+  "type": "software",
+  "authors": [
+    {
+      "name": "HemaAgent"
+    }
+  ],
+  "references": [
+    {
+      "type": "generic",
+      "title": "CytoSAE: Interpretable Cell Embeddings for Hematology",
+      "doi": "10.1007/978-3-032-05185-1_8"
+    }
+  ]
+}

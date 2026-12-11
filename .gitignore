@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+.DS_Store
+.env
+.env.*
+assets/
+data/
+external-assets/
+runs/
+*.npz
+*.npy
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.part
+*predictions*.csv

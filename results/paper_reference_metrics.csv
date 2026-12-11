@@ -1,0 +1,2 @@
+paper_name,model_name,dataset,dataset_version,split,task,metric_name,metric_definition,paper_value,paper_sd,unit,table_or_figure_number,source_url,checkpoint,evaluation_protocol
+CytoSAE,CytoSAE patient barcodes + logistic regression,AML_Hehr,TCIA 6PPE-4020,Patient-level evaluation,Five-class AML subtype and control classification,Weighted F1,Support-weighted mean of per-class F1,0.832,0.044,ratio,Figure 4 and Section 3.3,https://papers.miccai.org/miccai-2025/paper/4885_paper.pdf#page=7,8jsxk3co,Count latent activations per patient and retain latents using log10 threshold -3
